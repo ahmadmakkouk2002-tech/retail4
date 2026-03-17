@@ -10,14 +10,50 @@ import snaking from "@/assets/snaking.jpg";
 import hydroTruck from "@/assets/hydro-truck.png";
 import work1 from "@/assets/1.jpg";
 
-import hvac from "@/assets/hvac.jpg";
-import hoodCleaning from "@/assets/hood-cleaning.jpg";
-import work6 from "@/assets/6.jpg.jpeg";
-import work7 from "@/assets/7.jpg.jpeg";
-import work8 from "@/assets/8.jpg.jpeg";
+import image1 from "@/assets/work/room/051_AquitaineCt_May2023(1).jpg";
+import image2 from "@/assets/work/room/085_TV_AquitaneCt_May2023(1).jpg";
+import image3 from "@/assets/work/room/151_AquitaineCt_May2023(1).jpg";
+import image4 from "@/assets/work/room/182_AquitaneCt_May2023(1).jpg";
+import image5 from "@/assets/work/room/196_AquitaineCt_May2023(1).jpg";
+import image6 from "@/assets/work/room/2-5(16)(1).jpg";
+import image7 from "@/assets/work/room/2-5(5)(1).jpg";
+import image8 from "@/assets/work/room/DSC_0229-HDR-EditFinal(1).jpg";
+import image9 from "@/assets/work/room/DSC_0250-EditFinal(1).jpg";
+import image10 from "@/assets/work/room/DSC_0267-HDR-EditFinal(1).jpg";
+import image11 from "@/assets/work/room/DSC_0280-HDR-EditFinal(1).jpg";
+import image12 from "@/assets/work/room/DSC_0295-EditFinal(1).jpg";
+import image13 from "@/assets/work/room/DSC_0375-HDR-EditFinal(1).jpg";
+import image14 from "@/assets/work/room/DSC_0391-HDR-EditFinal(1).jpg";
+import image15 from "@/assets/work/room/DSC_0452-HDR-EditFinal(1).jpg";
+import image16 from "@/assets/work/room/Final-1-2(1).jpg";
+import image17 from "@/assets/work/room/Hulbert(1).jpg";
+import image18 from "@/assets/work/room/IMG_1626(1).jpeg";
+import image19 from "@/assets/work/room/IMG_1634(1).jpeg";
+import image20 from "@/assets/work/room/New(1).jpg";
 
 const constructionImages = [scissorLift, electrical, snaking, hydroTruck, work1];
-const remodelingImages = [hvac, hoodCleaning, work6, work7, work8];
+const remodelingImages = [
+  image1,
+  image2,
+  image3,
+  image4,
+  image5,
+  image6,
+  image7,
+  image8,
+  image9,
+  image10,
+  image11,
+  image12,
+  image13,
+  image14,
+  image15,
+  image16,
+  image17,
+  image18,
+  image19,
+  image20,
+];
 
 // Original, always-on carousel hook
 const useImageCarousel = (images: string[], interval = 4000) => {
@@ -40,7 +76,7 @@ const OwnersSection = () => {
     <section className="relative">
       <div className="grid md:grid-cols-2 min-h-[420px]">
         {/* Construction & Emergency Side */}
-        <Link to="/services#construction" className="group relative overflow-hidden block">
+        <Link to="/facility-emergency" className="group relative overflow-hidden block">
           {constructionImages.map((src, i) => (
             <img
               key={i}
@@ -74,10 +110,10 @@ const OwnersSection = () => {
                 <AlertTriangle className="w-6 h-6 text-accent" />
               </div>
               <h2 className="text-3xl md:text-4xl font-display text-gold leading-tight">
-                Construction &<br />Emergency
+                Facility Maintenance &<br />Emergency
               </h2>
               <p className="font-body text-gold-light/70 max-w-sm mx-auto">
-                Custom builds, renovations & 24/7 emergency response — fast, reliable, and built to last.
+                24/7 emergency response and proactive maintenance to keep your facility running smoothly.
               </p>
               <span className="inline-flex items-center gap-2 font-body font-semibold text-accent mt-4 transition-transform duration-300 group-hover:translate-x-2">
                 Explore Services <ArrowRight className="w-4 h-4" />
@@ -87,7 +123,7 @@ const OwnersSection = () => {
         </Link>
 
         {/* Remodeling Side */}
-        <Link to="/services#facility-maintenance" className="group relative overflow-hidden block">
+        <Link to="/construction-remodeling" className="group relative overflow-hidden block">
           {remodelingImages.map((src, i) => (
             <img
               key={i}
@@ -120,10 +156,10 @@ const OwnersSection = () => {
                 <Paintbrush className="w-7 h-7 text-accent" />
               </div>
               <h2 className="text-3xl md:text-4xl font-display text-gold leading-tight">
-                Remodeling
+                Construction & Remodeling
               </h2>
               <p className="font-body text-gold-light/70 max-w-sm mx-auto">
-                Transform your space with expert remodeling — kitchens, bathrooms, full home renovations.
+                Custom builds, renovations, and expert remodeling for homes and businesses.
               </p>
               <span className="inline-flex items-center gap-2 font-body font-semibold text-accent mt-4 transition-transform duration-300 group-hover:translate-x-2">
                 Explore Services <ArrowRight className="w-4 h-4" />
